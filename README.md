@@ -60,9 +60,9 @@ Review repeated notifications and event relationships to reduce unnecessary aler
 
 Regularly evaluate alert performance and update configurations as infrastructure and business requirements change.
 
-## How Fullhouse Technologies Supports Monitoring Optimization
+## How Fullhouse Technologies LLC Supports Monitoring Optimization
 
-Fullhouse Technologies helps organizations improve monitoring environments through platform administration, device onboarding, monitoring policy management, alert tuning, threshold optimization, dashboards, and reporting.
+Fullhouse Technologies LLC helps organizations improve monitoring environments through platform administration, device onboarding, monitoring policy management, alert tuning, threshold optimization, dashboards, and reporting.
 
 Its infrastructure monitoring expertise includes platforms such as Broadcom DX NetOps, Broadcom DX UIM, SolarWinds, Opsview, Grafana, and Prometheus.
 
